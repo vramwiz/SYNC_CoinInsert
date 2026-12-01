@@ -95,7 +95,7 @@ try {
         $pluginName = $tempPlugin
         'README.md' = $tempReadme
         'LICENSE' = Join-Path $projectDir 'LICENSE'
-        'THIRD_PARTY_NOTICES.md' = Join-Path $projectDir 'THIRD_PARTY_NOTICES.md'
+        'COMPONENT_NOTICES.md' = Join-Path $projectDir 'COMPONENT_NOTICES.md'
         'ThirdParty/LICENSE.AviUtl2-SDK.txt' = Join-Path $projectDir 'ThirdParty\LICENSE.AviUtl2-SDK.txt'
     }
     # ZIP 同梱の README は、同じタグのプレビュー画像を参照する。

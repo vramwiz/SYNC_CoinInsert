@@ -39,4 +39,4 @@ AviUtl2 のメディアオブジェクトです。自動販売機、券売機、
 
 ## ライセンス
 
-本体は GPL-3.0-only です。[ライセンス全文](LICENSE) · [共通基盤のライセンス表示](THIRD_PARTY_NOTICES.md)
+本体は GPL-3.0-only です。[ライセンス全文](LICENSE) · [共通基盤のライセンス表示](COMPONENT_NOTICES.md)

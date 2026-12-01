@@ -8,7 +8,7 @@
 
 - 著作権 Copyright (c) 2025 Kenkun
 - ライセンス MIT
-- 対象は `Source/Lib/AviUtl2FilterTypes.pas` の SDK 型定義、コールバックと編集 API の ABI 定義です。音声入力の ABI は公式 SDK の `filter2.h` と `MediaObject.cpp` に沿っています。[AviUtl ExEdit2 Plugin SDK 配布元](https://spring-fragrance.mints.ne.jp/aviutl/)
+- Delphi用の共通SDKは自作です。コイン投入演出で追加した音声入力のABIは、公式SDKの `filter2.h` と `MediaObject.cpp` を参照しており、公式SDKのライセンス表示はその参照元に限ります。[AviUtl ExEdit2 Plugin SDK 配布元](https://spring-fragrance.mints.ne.jp/aviutl/)
 - ライセンス全文は [ThirdParty/LICENSE.AviUtl2-SDK.txt](ThirdParty/LICENSE.AviUtl2-SDK.txt) を参照してください。
 
 ## 継承元
